@@ -1,0 +1,212 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body{
+    background-color: #000000;
+    color: #ffffff;
+}
+
+.container{
+    height: 100vh;
+    display: flex;
+}
+
+.navbar{
+    width: 300px;
+    background-color: #121212;
+    padding: 24px 24px 90px 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.nav-logo{
+    font-size: 24px;
+    display: flex;
+    color: #1DB954;
+    margin-bottom: 24px;
+    gap: 10px;
+    align-items: center;
+}
+
+.nav-logo i {
+    font-size: 32px;
+    color: #1db954;
+}
+
+.nav-logo p {
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.nav-library{
+    color: #1DB954;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.nav-library, .nav-library p {
+    color: #b3b3b3;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.nav-playlist, .nav-podcast{
+    background-color: #242424;
+    padding: 16px;
+    border-radius: 8px;
+}
+
+.nav-playlist button, .nav-podcast button{
+    background-color: #fff;
+    color: #000000;
+    border: none;
+    padding: 6px 10px;
+    margin-top: 16px;
+    cursor: pointer;
+    font-size: 12px;
+    border-radius: 20px;
+}
+
+.nav-playlist p, .nav-podcast p {
+    font-size: 12px;
+    color: #b3b3b3;
+    margin-top: 8px;
+}
+
+.nav-footer{
+    margin-top: auto;
+    flex-wrap: wrap;
+}
+
+.nav-footer a{
+    color: #a7a7a7;
+    text-decoration: none;
+    font-size: 12px;
+    margin-right: 12px;
+    margin-bottom: 8px;
+}
+
+.btn-language{
+    background-color: transparent;
+    border: 1px solid #fff;
+    color: #fff;
+    padding: 8px 12px;
+    margin-top: 16px;
+    cursor: pointer;
+    border-radius: 20px;
+}
+
+main {
+    padding: 24px;
+    flex-grow: 1;
+    overflow-y: auto;
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    background-color: #242424;
+    padding: 8px 16px;
+    border-radius: 20px;
+    width: 300px;
+}
+
+.header input {
+    background-color: transparent;
+    border: none;
+    color: #fff;
+    margin-left: 10px;
+    outline: none;
+    width: 100%;
+}
+
+.artist-grid, .album-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: 24px;
+    margin-bottom: 40px;
+}
+
+.artist-card, .album-card {
+    background-color: #181818;
+    padding: 16px;
+    border-radius: 8px;
+    text-align: center;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+}
+
+.artist-card:hover, .album-card:hover {
+    background-color: #282828;
+}
+
+.artist-card img {
+    width: 100%;
+    max-height: 70%;
+    border-radius: 50%;
+    margin-bottom: 16px;
+}
+
+.album-card img {
+    border-radius: 3px;
+}
+
+.artist-card h3 {
+    font-size: 12px;
+}
+
+.album-card h3 {
+    font-size: 12px;
+    margin-top: 16px;
+}
+
+.album-card p, .artist-card p {
+    font-size: 12px;
+    color: #b7b3b6;
+}
+
+.content {
+    margin-top: 40px;
+    width: 100%;
+}
+
+.content h2{
+    margin-bottom: 10px;
+}
+
+.banner {
+    position: fixed;
+    bottom: 0;
+    right: 0;
+    left: 0;
+    background: linear-gradient(90deg, #AF2896, #509BF5);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 14px;
+}
+
+.banner h2 {
+    font-size: 14px;
+}
+
+.banner p {
+    font-size: 10px;
+}
+
+.banner button {
+    border-radius: 20px;
+    color: #000;
+    border: none;
+    padding: 12px 20px;
+    font-weight: 600;
+    cursor: pointer;
+}
